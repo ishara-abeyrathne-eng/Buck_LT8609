@@ -4,7 +4,7 @@ A synchronous buck converter built around Analog Devices' LT8609, designed from 
 
 **Status:** designed and simulated. Not yet fabricated.
 
-![Altium 3D view](images/altium_3d_angle.png)
+![Altium 3D view](images/altium_3d_top.png)
 
 ## Key results (LTspice, 12 V input, 25 °C)
 
